@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "name": "occupied-ukraine-overview",
+  "metadata": {
+    "status": "schematic-overview",
+    "updated": "2026-12-17",
+    "note": "Only the Crimean peninsula is drawn as a broad schematic polygon. No current frontline or tactical boundaries are represented. Mainland occupied areas require separate official administrative-status verification.",
+    "sources": [
+      "UN General Assembly Resolution A/RES/68/262",
+      "Ukraine Ministry of Development, Order No. 376 as amended by Order No. 2291 (effective 2026-11-13)"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "crimea-overview",
+        "name_uk": "Автономна Республіка Крим і м. Севастополь",
+        "status_uk": "Тимчасово окупована територія України",
+        "since": "2014",
+        "confidence": "Схематичний оглядовий контур півострова; не кадастрова межа",
+        "source_title": "Генеральна Асамблея ООН, резолюція A/RES/68/262",
+        "source_url": "https://mandates.un.org/mandate/A/RES/68/262",
+        "note": "Резолюція підтверджує територіальну цілісність України в міжнародно визнаних кордонах та не визнає зміну статусу Криму і Севастополя."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.48,
+              46.18
+            ],
+            [
+              33.25,
+              46.15
+            ],
+            [
+              34.05,
+              46.08
+            ],
+            [
+              34.75,
+              45.98
+            ],
+            [
+              35.35,
+              45.92
+            ],
+            [
+              36.25,
+              45.35
+            ],
+            [
+              36.65,
+              45.12
+            ],
+            [
+              36.55,
+              44.82
+            ],
+            [
+              36.3,
+              44.55
+            ],
+            [
+              36.05,
+              44.42
+            ],
+            [
+              35.75,
+              44.38
+            ],
+            [
+              35.45,
+              44.48
+            ],
+            [
+              35.1,
+              44.55
+            ],
+            [
+              34.75,
+              44.48
+            ],
+            [
+              34.4,
+              44.42
+            ],
+            [
+              34.05,
+              44.38
+            ],
+            [
+              33.75,
+              44.48
+            ],
+            [
+              33.45,
+              44.58
+            ],
+            [
+              33.15,
+              44.68
+            ],
+            [
+              32.85,
+              44.78
+            ],
+            [
+              32.55,
+              44.92
+            ],
+            [
+              32.45,
+              45.25
+            ],
+            [
+              32.42,
+              45.6
+            ],
+            [
+              32.4,
+              45.92
+            ],
+            [
+              32.48,
+              46.18
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

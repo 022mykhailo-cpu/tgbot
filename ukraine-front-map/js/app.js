@@ -18,9 +18,6 @@ document.querySelectorAll('input[name="basemap"]').forEach(input=>input.addEvent
 const configs={
 occupied2014:{color:"#4e0715",fillColor:"#790d20",label:"Крим — окупація з 2014 року"},
 occupiedLater:{color:"#8f111b",fillColor:"#d62839",label:"Частково окуповані області України"},
-foreign:{color:"#563080",fillColor:"#8754c7",label:"Історичні приклади поза Україною"},
-liberated:{color:"#17633d",fillColor:"#2d9b62",label:"Історичні позначки деокупації"},
-recent:{color:"#174c8c",fillColor:"#2878d0",label:"Історичні події в Курській області"}
 };
 const layers={};
 const safe=value=>String(value).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
@@ -34,7 +31,7 @@ layer.bindPopup(rows.join(""));
 if(p.name_uk)layer.bindTooltip(safe(p.name_uk),{sticky:true});
 }
 });
-const files={occupied2014:"data/occupied-ukraine.geojson",occupiedLater:"data/occupied-mainland.geojson",foreign:"data/foreign-occupation.geojson",liberated:"data/liberated-ukraine.geojson",recent:"data/recent-events.geojson"};
+const files={occupied2014:"data/occupied-ukraine.geojson",occupiedLater:"data/occupied-mainland.geojson"};
 async function loadLayers(){
 const results=await Promise.all(Object.entries(files).map(async([key,url])=>{
 try{const response=await fetch(url,{cache:"no-store"});if(!response.ok)throw new Error("HTTP "+response.status);const data=await response.json();layers[key].addData(data).addTo(map);return {key,count:Array.isArray(data.features)?data.features.length:0};}

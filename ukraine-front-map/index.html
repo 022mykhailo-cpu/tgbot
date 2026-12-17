@@ -24,7 +24,7 @@
 
 <aside class="floating-panel menu-panel" id="menu-panel" hidden>
 <div class="panel-title"><strong>UKRAINE FRONT MAP</strong><button class="close-button" data-close="menu-panel" aria-label="Закрити">×</button></div>
-<p class="muted">Інтерактивна оглядова карта та історичні дані.</p>
+<p class="muted">Оглядова карта України з адміністративними шарами.</p>
 <button class="panel-action" id="home-view">⌖ Показати Україну</button>
 <p class="safety-note">На карті немає оперативних військових позицій, напрямків руху чи актуальних тактичних меж.</p>
 </aside>
@@ -38,28 +38,25 @@
 <h3>Інформаційні шари</h3>
 <label class="layer-row"><input type="checkbox" data-layer="occupied2014" checked><span class="swatch swatch-crimea"></span><span>Крим — окупація з 2014 року</span></label>
 <label class="layer-row"><input type="checkbox" data-layer="occupiedLater" checked><span class="swatch swatch-occupied"></span><span>Адміністративні контури частково окупованих областей</span></label>
-<label class="layer-row"><input type="checkbox" data-layer="foreign" checked><span class="swatch swatch-history"></span><span>Історичні приклади поза Україною</span></label>
-<label class="layer-row"><input type="checkbox" data-layer="liberated" checked><span class="swatch swatch-liberated"></span><span>Історичні позначки деокупації</span></label>
-<label class="layer-row"><input type="checkbox" data-layer="recent" checked><span class="swatch swatch-recent"></span><span>Історичні події в Курській області</span></label>
 <p class="muted small">Шари можна вмикати та вимикати незалежно один від одного.</p>
 </aside>
 
 <aside class="floating-panel info-panel" id="info-panel" hidden>
 <div class="panel-title"><strong>ПРО КАРТУ</strong><button class="close-button" data-close="info-panel" aria-label="Закрити">×</button></div>
-<p>UKRAINE FRONT MAP — незалежний оглядовий проєкт з історичними та адміністративними шарами.</p>
+<p>UKRAINE FRONT MAP — оглядова карта адміністративних регіонів України.</p>
 <p class="safety-note">Червоні пунктирні контури показують цілі адміністративні області, де частина території тимчасово окупована. Вони НЕ показують площу окупації чи лінію фронту. Адміністративні межі взято з відкритих геоданих OpenStreetMap; інші історичні шари мають власні примітки про точність.</p>
-<p class="muted small">Дата набору даних: 17.12.2026. Історичний архів із перемиканням дат ще не підключений.</p>
+<p class="muted small">Адміністративні контури областей — довідкові. Вони не є точною межею контролю або лінією фронту.</p>
 <p class="muted small">Затримка публікації 48 годин наразі технічно не реалізована на статичному GitHub Pages.</p>
 <a href="https://zakon.rada.gov.ua/laws/show/z1439-26" target="_blank" rel="noopener">Офіційний перелік України</a>
 </aside>
 
 <div class="map-status" id="map-status" role="status">Завантаження шарів карти…</div>
 <div class="history-bar">
-<div class="history-label"><span class="history-dot"></span><span>ІСТОРИЧНИЙ ОГЛЯД</span></div>
+<div class="history-label"><span class="history-dot"></span><span>ОГЛЯД КАРТИ УКРАЇНИ</span></div>
 <div class="history-date"><span class="date-icon">▦</span><strong>17.12.2026</strong></div>
-<div class="history-unavailable">Архів дат ще не підключено</div>
+<div class="history-unavailable">Адміністративний огляд</div>
 </div>
-<div class="bottom-disclaimer">Не є картою поточної бойової обстановки</div>
+<div class="bottom-disclaimer">Не показує точну поточну лінію фронту</div>
 </main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script src="js/app.js"></script>

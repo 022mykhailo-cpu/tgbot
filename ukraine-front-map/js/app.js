@@ -25,7 +25,7 @@ recent:{color:"#174c8c",fillColor:"#2878d0",label:"Історичні події
 const layers={};
 const safe=value=>String(value).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
 for(const key of Object.keys(configs))layers[key]=L.geoJSON(null,{
-style:()=>({color:configs[key].color,weight:1.5,opacity:1,fillColor:configs[key].fillColor,fillOpacity:.45}),
+style:feature=>key==="occupiedLater"?({color:"#d62839",weight:2.8,opacity:1,dashArray:"7 5",fillColor:"#d62839",fillOpacity:0.035}):({color:configs[key].color,weight:1.5,opacity:1,fillColor:configs[key].fillColor,fillOpacity:.45}),
 pointToLayer:(feature,latlng)=>L.circleMarker(latlng,{radius:key==="liberated"?7:9,color:configs[key].color,weight:2,fillColor:configs[key].fillColor,fillOpacity:.92}),
 onEachFeature:(feature,layer)=>{
 const p=feature.properties||{};

@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "historical-cross-border-events",
+  "metadata": {
+    "updated": "2026-12-17",
+    "note": "Blue layer records a past event only. It does not show current control, frontline, or the area held at any point."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kursk-2024",
+        "name_uk": "Курська область РФ — історична позначка подій 2024–2025 років",
+        "status_uk": "Історичний запис про тимчасову присутність українських сил у регіоні; не є позначенням поточного контролю або межі території",
+        "date": "серпень 2024 — березень 2025",
+        "source_title": "UK Parliament, Ukraine conflict: an overview (22.08.2025)",
+        "source_url": "https://researchbriefings.files.parliament.uk/documents/CBP-9723/CBP-9723.pdf",
+        "confidence": "Лише регіональна історична позначка; без меж і тактичних деталей"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2,
+          51.7
+        ]
+      }
+    }
+  ]
+}

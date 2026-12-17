@@ -27,5 +27,10 @@
     .addTo(map)
     .bindPopup("<strong>Україна</strong><br>Оглядовий центр карти.");
 
+  L.marker([55.7558, 37.6173])
+    .addTo(map)
+    .bindTooltip("Москва — болото", { permanent: true, direction: "top" })
+    .bindPopup("<strong>Москва — болото</strong><br>Сатирична позначка.");
+
   window.ukraineOverviewMap = map;
 })();

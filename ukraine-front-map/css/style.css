@@ -7,6 +7,7 @@
   --muted: #9eafc5;
   --line: #2b3b53;
   --blue: #3d7ee8;
+  --history-red: #d62839;
 }
 * { box-sizing: border-box; }
 body {
@@ -34,20 +35,22 @@ p { line-height: 1.55; }
 .layout { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(260px, .8fr); gap: 18px; padding: 22px clamp(14px, 3vw, 38px); }
 .map-panel, .card { border: 1px solid var(--line); border-radius: 13px; background: var(--panel); }
 .map-panel { padding: 14px; min-width: 0; }
-.panel-heading { display: flex; justify-content: space-between; align-items: center; padding: 3px 3px 13px; }
+.panel-heading { display: flex; justify-content: space-between; align-items: center; padding: 3px 3px 13px; gap: 12px; }
 .panel-heading span { color: var(--muted); font-size: 12px; }
-#map { height: min(68vh, 650px); min-height: 360px; border-radius: 9px; background: #dbe5ef; }
-.map-note { margin: 10px 3px 2px; font-size: 12px; }
+#map { height: min(72vh, 720px); min-height: 380px; border-radius: 9px; background: #dbe5ef; }
+.map-legend { display: flex; align-items: center; gap: 9px; margin: 12px 3px 2px; color: #c4d0df; font-size: 12px; }
+.legend-swatch { width: 15px; height: 15px; flex: 0 0 15px; border: 1px solid #8f111b; border-radius: 3px; background: var(--history-red); opacity: .8; }
+.map-note { margin: 9px 3px 2px; font-size: 12px; }
 .side-panel { display: grid; align-content: start; gap: 14px; }
 .card { padding: 18px; }
 .card p:not(.eyebrow) { color: #c4d0df; font-size: 14px; }
 .card ul { padding-left: 19px; color: #c4d0df; font-size: 14px; line-height: 1.7; }
-.metric { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
-.metric strong { font-size: 20px; }
-.metric span { align-self: center; color: var(--muted); font-size: 12px; }
+.layer-status { padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); }
+.caution { color: #f3bd76 !important; }
 footer { padding: 18px; text-align: center; font-size: 12px; }
+.leaflet-popup-content { line-height: 1.5; }
 @media (max-width: 800px) {
   .topbar { align-items: flex-start; flex-direction: column; }
   .layout { grid-template-columns: 1fr; }
-  #map { height: 55vh; min-height: 320px; }
+  #map { height: 58vh; min-height: 340px; }
 }

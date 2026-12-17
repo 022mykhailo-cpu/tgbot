@@ -9,71 +9,30 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="topbar">
-    <div>
-      <p class="eyebrow">ІНФОРМАЦІЙНИЙ ПРОЄКТ</p>
-      <h1>UKRAINE FRONT MAP</h1>
-      <p class="subtitle">Загальна географія та історична аналітика</p>
-    </div>
-    <span class="status">ОГЛЯДОВА КАРТА · БЕЗ ТАКТИЧНИХ ДАНИХ</span>
-  </header>
-
-  <main class="layout">
-    <section class="map-panel" aria-label="Оглядова карта України та Європи">
-      <div class="panel-heading">
-        <h2>Україна та Європа</h2>
-        <span>Оглядова карта</span>
-      </div>
-      <div id="map" role="application" aria-label="Інтерактивна оглядова карта"></div>
-      <div class="legend">
-        <div class="map-legend"><span class="legend-swatch occupied-2014-swatch"></span><span>Темно-червоний — українські території, окуповані з 2014 року</span></div>
-        <div class="map-legend"><span class="legend-swatch occupied-later-swatch"></span><span>Червоний — інші тимчасово окуповані території України</span></div>
-        <div class="map-legend"><span class="legend-swatch foreign-swatch"></span><span>Фіолетовий — території інших держав/народів, окуповані Росією</span></div>
-        <div class="map-legend"><span class="legend-swatch liberated-swatch"></span><span>Зелений — звільнені Україною території</span></div>
-        <div class="map-legend"><span class="legend-swatch recent-swatch"></span><span>Синій — історичні позначки нещодавнього звільнення/тимчасового контролю</span></div>
-      </div>
-      <p class="map-note">Кольори задають категорії, а не підтверджують, що всі відповідні території вже нанесені. Карта не показує поточну лінію фронту, позиції підрозділів або тактичні координати. Контури, позначені як схематичні, не є точними адміністративними межами.</p>
-    </section>
-
-    <aside class="side-panel">
-      <section class="card">
-        <p class="eyebrow">ОКУПОВАНІ ТЕРИТОРІЇ УКРАЇНИ</p>
-        <h2>Оглядові шари</h2>
-        <p>Темно-червоним позначаються території, окуповані з 2014 року; червоним — інші українські території, окупація яких підтверджена офіційними джерелами.</p>
-        <p id="occupied-layer-status" class="layer-status">Завантаження шару…</p>
-        <p class="caution">Наявний контур Криму є схематичним. Материкові ділянки додаються лише після перевірки статусу; не вся область автоматично вважається окупованою.</p>
-      </section>
-
-      <section class="card">
-        <p class="eyebrow">ІСТОРИЧНИЙ ШАР</p>
-        <h2>Території поза Україною</h2>
-        <p>Фіолетовий колір призначений для окремих історично задокументованих випадків окупації або анексії Російською імперією, СРСР чи РФ. Для кожного об'єкта буде вказано назву, період і джерело.</p>
-        <p id="history-layer-status" class="layer-status">Завантаження історичного шару…</p>
-      </section>
-
-      <section class="card">
-        <p class="eyebrow">ЗВІЛЬНЕНІ ТА ІСТОРИЧНІ ПОЗНАЧКИ</p>
-        <h2>Зелений і синій шари</h2>
-        <p>Зелений — території України, звільнення яких підтверджене історичними джерелами. Синій — лише узагальнені, датовані історичні позначки; актуальний контроль територій і зміни фронту не відображаються.</p>
-        <p class="layer-status">Дані цих шарів ще не нанесені. Вони не повинні створювати враження актуальної військової обстановки.</p>
-      </section>
-
-      <section class="card">
-        <p class="eyebrow">ДЖЕРЕЛА ТА МЕТОД</p>
-        <ul>
-          <li>Офіційний перелік України: наказ № 376 зі змінами, чинними з 13.11.2026.</li>
-          <li>Резолюція Генеральної Асамблеї ООН A/RES/68/262 щодо територіальної цілісності України.</li>
-          <li>Для кожного шару вказуються дата події, дата оновлення та джерело.</li>
-          <li>Мінімальна затримка публікації — 48 годин; вона не робить точні тактичні дані безпечними для публікації.</li>
-        </ul>
-        <p><a href="https://zakon.rada.gov.ua/laws/show/z1439-26" target="_blank" rel="noopener">Офіційні зміни до переліку</a></p>
-        <p><a href="https://mandates.un.org/mandate/A/RES/68/262" target="_blank" rel="noopener">Резолюція ООН A/RES/68/262</a></p>
-      </section>
-    </aside>
-  </main>
-
-  <footer>UKRAINE FRONT MAP · Інформаційна карта з перевіркою джерел</footer>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="js/app.js"></script>
-</body>
-</html>
+<header class="topbar"><div><p class="eyebrow">ІНФОРМАЦІЙНИЙ ПРОЄКТ</p><h1>UKRAINE FRONT MAP</h1><p class="subtitle">Загальна географія та історична аналітика</p></div><span class="status">ОГЛЯДОВА КАРТА · БЕЗ ТАКТИЧНИХ ДАНИХ</span></header>
+<main class="layout">
+<section class="map-panel" aria-label="Оглядова карта України та Європи">
+<div class="panel-heading"><h2>Україна, Європа та Кавказ</h2><span>Інтерактивна оглядова карта</span></div>
+<div id="map" role="application" aria-label="Інтерактивна оглядова карта"></div>
+<div class="legend">
+<div class="map-legend"><span class="legend-swatch occupied-2014-swatch"></span><span>Темно-червоний — українські території, окуповані з 2014 року</span></div>
+<div class="map-legend"><span class="legend-swatch occupied-later-swatch"></span><span>Червоний — інші частково окуповані території України (регіональні позначки)</span></div>
+<div class="map-legend"><span class="legend-swatch foreign-swatch"></span><span>Фіолетовий — історичні окупації/анексії поза Україною</span></div>
+<div class="map-legend"><span class="legend-swatch liberated-swatch"></span><span>Зелений — звільнені Україною території (історичні позначки)</span></div>
+<div class="map-legend"><span class="legend-swatch recent-swatch"></span><span>Синій — історична позначка подій у Курській області, 2024–2025</span></div>
+</div>
+<p class="map-note">Карта не показує поточну лінію фронту, позиції підрозділів або точні межі військового контролю. Кольорові точки позначають регіони чи населені пункти, а не площу окупації. Схематичні полігони не є точними адміністративними межами.</p>
+</section>
+<aside class="side-panel">
+<section class="card"><p class="eyebrow">УКРАЇНСЬКІ ТЕРИТОРІЇ</p><h2>Окупація</h2><p>Темно-червоним позначено Крим як територію України, окуповану з 2014 року. Червоні точки вказують на області, де частина території перебуває під окупацією; вони не зафарбовують усю область.</p><p id="occupied-layer-status" class="layer-status">Завантаження…</p></section>
+<section class="card"><p class="eyebrow">ПОЗА УКРАЇНОЮ</p><h2>Історичні приклади</h2><p>Фіолетовий шар містить Абхазію та Цхінвальський регіон Грузії, історію Ічкерії/Чечні, Балтійські держави та Калінінградський регіон. Для кожного об'єкта вказані період і правовий/історичний контекст.</p><p id="history-layer-status" class="layer-status">Завантаження…</p></section>
+<section class="card"><p class="eyebrow">ЗВІЛЬНЕННЯ</p><h2>Зелений шар</h2><p>Історичні позначки деокупації Київщини, Чернігівщини, Сумщини, Балаклії, Ізюма, Куп'янська та Херсона. Точки не є межами звільнених територій.</p><p id="liberated-layer-status" class="layer-status">Завантаження…</p></section>
+<section class="card"><p class="eyebrow">СИНІЙ ШАР</p><h2>Курська область</h2><p>Позначено лише історичну регіональну згадку про події 2024–2025 років. Це не твердження про нинішній контроль України над будь-якою частиною РФ і не карта меж присутності.</p><p id="recent-layer-status" class="layer-status">Завантаження…</p></section>
+<section class="card"><p class="eyebrow">ДЖЕРЕЛА ТА МЕТОД</p><ul>
+<li>ЄСПЛ: справа Georgia v. Russia (II).</li><li>Oxford Academic: історія радянської окупації Балтійських держав.</li><li>U.S. Department of Defense та UCDP: історія Чечні/Ічкерії.</li><li>Уряд України та парламентська довідка Великої Британії: історичні події в Україні й Курській області.</li><li>Офіційний перелік України: наказ № 376 зі змінами.</li></ul>
+<p><a href="https://hudoc.echr.coe.int/?i=001-207757" target="_blank" rel="noopener">ЄСПЛ — Грузія проти Росії (II)</a></p><p><a href="https://academic.oup.com/jcs/article-abstract/58/4/633/2541492" target="_blank" rel="noopener">Історія Балтійських держав</a></p><p><a href="https://zakon.rada.gov.ua/laws/show/z1439-26" target="_blank" rel="noopener">Офіційний перелік України</a></p>
+<p class="caution">Затримка публікації 48 годин поки не реалізована технічно: це статичний сайт GitHub Pages. Не публікуйте сюди оперативні дані.</p></section>
+</aside></main>
+<footer>UKRAINE FRONT MAP · Інформаційна карта з перевіркою джерел</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script><script src="js/app.js"></script>
+</body></html>

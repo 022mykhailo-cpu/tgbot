@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "name": "occupied-ukraine-administrative-notes",
+  "metadata": {
+    "updated": "2026-12-17",
+    "note": "Region-level reference markers only. They do not represent the occupied area or a frontline and do not imply that an entire oblast is occupied."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name_uk": "Донецька область",
+        "status_uk": "Частина території тимчасово окупована; межі тут не показані",
+        "since": "з 2014 року",
+        "source_url": "https://zakon.rada.gov.ua/laws/show/z1439-26",
+        "confidence": "Оглядова позначка області, не контур окупації"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8,
+          48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name_uk": "Луганська область",
+        "status_uk": "Частина території тимчасово окупована; межі тут не показані",
+        "since": "з 2014 року",
+        "source_url": "https://zakon.rada.gov.ua/laws/show/z1439-26",
+        "confidence": "Оглядова позначка області, не контур окупації"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.3,
+          48.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name_uk": "Запорізька область",
+        "status_uk": "Частина території тимчасово окупована; межі тут не показані",
+        "since": "з 2022 року",
+        "source_url": "https://zakon.rada.gov.ua/laws/show/z1439-26",
+        "confidence": "Оглядова позначка області, не контур окупації"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5,
+          47.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name_uk": "Херсонська область",
+        "status_uk": "Частина території тимчасово окупована; межі тут не показані",
+        "since": "з 2022 року",
+        "source_url": "https://zakon.rada.gov.ua/laws/show/z1439-26",
+        "confidence": "Оглядова позначка області, не контур окупації"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.4,
+          46.6
+        ]
+      }
+    }
+  ]
+}

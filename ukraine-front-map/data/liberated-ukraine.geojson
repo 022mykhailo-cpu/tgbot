@@ -1,0 +1,136 @@
+{
+  "type": "FeatureCollection",
+  "name": "ukraine-liberated-historical-points",
+  "metadata": {
+    "updated": "2026-12-17",
+    "note": "Historical, generalized place markers for documented de-occupation events; not current military status."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lib-0",
+        "name_uk": "Київська область",
+        "status_uk": "Звільнення від російської окупації у квітні 2022 року",
+        "date": "2022",
+        "source_url": "https://researchbriefings.files.parliament.uk/documents/CBP-9723/CBP-9723.pdf",
+        "confidence": "Історична позначка населеного пункту/області, не межа"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5,
+          50.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lib-1",
+        "name_uk": "Чернігівська область",
+        "status_uk": "Завершення російської окупації навесні 2022 року",
+        "date": "2022",
+        "source_url": "https://researchbriefings.files.parliament.uk/documents/CBP-9723/CBP-9723.pdf",
+        "confidence": "Історична позначка населеного пункту/області, не межа"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.3,
+          51.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lib-2",
+        "name_uk": "Сумська область",
+        "status_uk": "Відновлення контролю України над територією області навесні 2022 року",
+        "date": "2022",
+        "source_url": "https://researchbriefings.files.parliament.uk/documents/CBP-9723/CBP-9723.pdf",
+        "confidence": "Історична позначка населеного пункту/області, не межа"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8,
+          50.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lib-3",
+        "name_uk": "Балаклія, Харківська область",
+        "status_uk": "Звільнена у вересні 2022 року",
+        "date": "08.09.2022",
+        "source_url": "https://nhc.no/content/uploads/2025/08/Arbitrary-detention-and-torture-Balakliia-under-Russian-Occupation-finished.pdf",
+        "confidence": "Історична позначка населеного пункту/області, не межа"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.85,
+          49.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lib-4",
+        "name_uk": "Ізюм, Харківська область",
+        "status_uk": "Звільнений у вересні 2022 року",
+        "date": "вересень 2022",
+        "source_url": "https://researchbriefings.files.parliament.uk/documents/CBP-9723/CBP-9723.pdf",
+        "confidence": "Історична позначка населеного пункту/області, не межа"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.25,
+          49.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lib-5",
+        "name_uk": "Куп'янськ, Харківська область",
+        "status_uk": "Звільнений у вересні 2022 року",
+        "date": "вересень 2022",
+        "source_url": "https://researchbriefings.files.parliament.uk/documents/CBP-9723/CBP-9723.pdf",
+        "confidence": "Історична позначка населеного пункту/області, не межа"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6,
+          49.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lib-6",
+        "name_uk": "Херсон",
+        "status_uk": "Звільнений у листопаді 2022 року",
+        "date": "11.11.2022",
+        "source_url": "https://mvs.gov.ua/en/news/deokupaciia-xersona-stabilizaciini-zaxodi-mvs-ukrayini",
+        "confidence": "Історична позначка населеного пункту/області, не межа"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.62,
+          46.64
+        ]
+      }
+    }
+  ]
+}

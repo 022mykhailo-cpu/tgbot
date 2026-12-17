@@ -8,6 +8,7 @@
   --line: #2b3b53;
   --blue: #3d7ee8;
   --history-red: #d62839;
+  --occupied-orange: #ef8354;
 }
 * { box-sizing: border-box; }
 body {
@@ -39,7 +40,9 @@ p { line-height: 1.55; }
 .panel-heading span { color: var(--muted); font-size: 12px; }
 #map { height: min(72vh, 720px); min-height: 380px; border-radius: 9px; background: #dbe5ef; }
 .map-legend { display: flex; align-items: center; gap: 9px; margin: 12px 3px 2px; color: #c4d0df; font-size: 12px; }
-.legend-swatch { width: 15px; height: 15px; flex: 0 0 15px; border: 1px solid #8f111b; border-radius: 3px; background: var(--history-red); opacity: .8; }
+.legend-swatch { width: 15px; height: 15px; flex: 0 0 15px; border: 1px solid; border-radius: 3px; opacity: .85; }
+.history-swatch { border-color: #8f111b; background: var(--history-red); }
+.occupied-swatch { border-color: #8a3b12; background: var(--occupied-orange); }
 .map-note { margin: 9px 3px 2px; font-size: 12px; }
 .side-panel { display: grid; align-content: start; gap: 14px; }
 .card { padding: 18px; }
@@ -47,6 +50,7 @@ p { line-height: 1.55; }
 .card ul { padding-left: 19px; color: #c4d0df; font-size: 14px; line-height: 1.7; }
 .layer-status { padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); }
 .caution { color: #f3bd76 !important; }
+.card a { color: #9fc2ff; }
 footer { padding: 18px; text-align: center; font-size: 12px; }
 .leaflet-popup-content { line-height: 1.5; }
 @media (max-width: 800px) {

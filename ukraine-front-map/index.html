@@ -2,37 +2,59 @@
 <html lang="uk">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="UKRAINE FRONT MAP — оглядова карта України та історична географія">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171a20">
+  <meta name="description" content="UKRAINE FRONT MAP — інтерактивна оглядова карта України та історична аналітика">
   <title>UKRAINE FRONT MAP</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="topbar"><div><p class="eyebrow">ІНФОРМАЦІЙНИЙ ПРОЄКТ</p><h1>UKRAINE FRONT MAP</h1><p class="subtitle">Загальна географія та історична аналітика</p></div><span class="status">ОГЛЯДОВА КАРТА · БЕЗ ТАКТИЧНИХ ДАНИХ</span></header>
-<main class="layout">
-<section class="map-panel" aria-label="Оглядова карта України та Європи">
-<div class="panel-heading"><h2>Україна, Європа та Кавказ</h2><span>Інтерактивна оглядова карта</span></div>
-<div id="map" role="application" aria-label="Інтерактивна оглядова карта"></div>
-<div class="legend">
-<div class="map-legend"><span class="legend-swatch occupied-2014-swatch"></span><span>Темно-червоний — українські території, окуповані з 2014 року</span></div>
-<div class="map-legend"><span class="legend-swatch occupied-later-swatch"></span><span>Червоний — інші частково окуповані території України (регіональні позначки)</span></div>
-<div class="map-legend"><span class="legend-swatch foreign-swatch"></span><span>Фіолетовий — історичні окупації/анексії поза Україною</span></div>
-<div class="map-legend"><span class="legend-swatch liberated-swatch"></span><span>Зелений — звільнені Україною території (історичні позначки)</span></div>
-<div class="map-legend"><span class="legend-swatch recent-swatch"></span><span>Синій — історична позначка подій у Курській області, 2024–2025</span></div>
-</div>
-<p class="map-note">Карта не показує поточну лінію фронту, позиції підрозділів або точні межі військового контролю. Кольорові точки позначають регіони чи населені пункти, а не площу окупації. Схематичні полігони не є точними адміністративними межами.</p>
-</section>
-<aside class="side-panel">
-<section class="card"><p class="eyebrow">УКРАЇНСЬКІ ТЕРИТОРІЇ</p><h2>Окупація</h2><p>Темно-червоним позначено Крим як територію України, окуповану з 2014 року. Червоні точки вказують на області, де частина території перебуває під окупацією; вони не зафарбовують усю область.</p><p id="occupied-layer-status" class="layer-status">Завантаження…</p></section>
-<section class="card"><p class="eyebrow">ПОЗА УКРАЇНОЮ</p><h2>Історичні приклади</h2><p>Фіолетовий шар містить Абхазію та Цхінвальський регіон Грузії, історію Ічкерії/Чечні, Балтійські держави та Калінінградський регіон. Для кожного об'єкта вказані період і правовий/історичний контекст.</p><p id="history-layer-status" class="layer-status">Завантаження…</p></section>
-<section class="card"><p class="eyebrow">ЗВІЛЬНЕННЯ</p><h2>Зелений шар</h2><p>Історичні позначки деокупації Київщини, Чернігівщини, Сумщини, Балаклії, Ізюма, Куп'янська та Херсона. Точки не є межами звільнених територій.</p><p id="liberated-layer-status" class="layer-status">Завантаження…</p></section>
-<section class="card"><p class="eyebrow">СИНІЙ ШАР</p><h2>Курська область</h2><p>Позначено лише історичну регіональну згадку про події 2024–2025 років. Це не твердження про нинішній контроль України над будь-якою частиною РФ і не карта меж присутності.</p><p id="recent-layer-status" class="layer-status">Завантаження…</p></section>
-<section class="card"><p class="eyebrow">ДЖЕРЕЛА ТА МЕТОД</p><ul>
-<li>ЄСПЛ: справа Georgia v. Russia (II).</li><li>Oxford Academic: історія радянської окупації Балтійських держав.</li><li>U.S. Department of Defense та UCDP: історія Чечні/Ічкерії.</li><li>Уряд України та парламентська довідка Великої Британії: історичні події в Україні й Курській області.</li><li>Офіційний перелік України: наказ № 376 зі змінами.</li></ul>
-<p><a href="https://hudoc.echr.coe.int/?i=001-207757" target="_blank" rel="noopener">ЄСПЛ — Грузія проти Росії (II)</a></p><p><a href="https://academic.oup.com/jcs/article-abstract/58/4/633/2541492" target="_blank" rel="noopener">Історія Балтійських держав</a></p><p><a href="https://zakon.rada.gov.ua/laws/show/z1439-26" target="_blank" rel="noopener">Офіційний перелік України</a></p>
-<p class="caution">Затримка публікації 48 годин поки не реалізована технічно: це статичний сайт GitHub Pages. Не публікуйте сюди оперативні дані.</p></section>
-</aside></main>
-<footer>UKRAINE FRONT MAP · Інформаційна карта з перевіркою джерел</footer>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script><script src="js/app.js"></script>
-</body></html>
+  <main class="map-shell">
+    <div id="map" role="application" aria-label="Інтерактивна оглядова карта України"></div>
+
+    <header class="map-topbar">
+      <button class="tool-button menu-button" id="menu-toggle" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      <div class="brand"><span class="brand-mark">♞</span><span><strong>UKRAINE</strong><strong>FRONT MAP</strong></span></div>
+      <div class="top-actions">
+        <button class="tool-button" id="layers-toggle" aria-label="Шари карти">▤</button>
+        <button class="tool-button" id="info-toggle" aria-label="Інформація">ⓘ</button>
+      </div>
+    </header>
+
+    <aside class="floating-panel menu-panel" id="menu-panel" hidden>
+      <div class="panel-title"><strong>UKRAINE FRONT MAP</strong><button class="close-button" data-close="menu-panel" aria-label="Закрити">×</button></div>
+      <p class="muted">Оглядова карта та історичні дані</p>
+      <button class="panel-action" id="home-view">Показати Україну</button>
+      <p class="safety-note">Карта не містить оперативної лінії фронту, позицій підрозділів або тактичних позначок.</p>
+    </aside>
+
+    <aside class="floating-panel layers-panel" id="layers-panel" hidden>
+      <div class="panel-title"><strong>ШАРИ КАРТИ</strong><button class="close-button" data-close="layers-panel" aria-label="Закрити">×</button></div>
+      <label class="layer-row"><input type="checkbox" data-layer="occupied2014" checked><span class="swatch swatch-crimea"></span><span>Крим — окупація з 2014 року</span></label>
+      <label class="layer-row"><input type="checkbox" data-layer="occupiedLater" checked><span class="swatch swatch-occupied"></span><span>Частково окуповані області України</span></label>
+      <label class="layer-row"><input type="checkbox" data-layer="foreign" checked><span class="swatch swatch-history"></span><span>Історичні приклади поза Україною</span></label>
+      <label class="layer-row"><input type="checkbox" data-layer="liberated" checked><span class="swatch swatch-liberated"></span><span>Історичні позначки деокупації</span></label>
+      <label class="layer-row"><input type="checkbox" data-layer="recent" checked><span class="swatch swatch-recent"></span><span>Історичні події в Курській області</span></label>
+      <p class="muted small">Перемикачі вмикають і вимикають відповідні інформаційні шари.</p>
+    </aside>
+
+    <aside class="floating-panel info-panel" id="info-panel" hidden>
+      <div class="panel-title"><strong>ПРО КАРТУ</strong><button class="close-button" data-close="info-panel" aria-label="Закрити">×</button></div>
+      <p>UKRAINE FRONT MAP — оглядовий інформаційний проєкт з історичними та адміністративними шарами.</p>
+      <p class="safety-note">Точки позначають регіони або населені пункти, а не точну площу контролю. Схематичні полігони не є точними межами.</p>
+      <p class="muted small">Затримка публікації 48 годин наразі технічно не реалізована на статичному GitHub Pages.</p>
+      <a href="https://zakon.rada.gov.ua/laws/show/z1439-26" target="_blank" rel="noopener">Офіційний перелік України</a>
+    </aside>
+
+    <div class="map-status" id="map-status" role="status">Завантаження шарів карти…</div>
+    <div class="bottom-bar">
+      <div class="bottom-caption"><span class="live-dot"></span><span>ІСТОРИЧНІ ТА ОГЛЯДОВІ ДАНІ</span></div>
+      <div class="bottom-warning">Не є картою поточної бойової обстановки</div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
